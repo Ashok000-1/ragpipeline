@@ -21,5 +21,5 @@ Upload any PDF → AI reads and indexes it → Ask questions → Get answers fro
 5. Open: `http://127.0.0.1:8000`
 
 ## Project by
-Chinnaraja S — AI Engineer | MCA 2026, HCET Coimbatore  
+Chinnaraja S — AI Engineer | MCA 2026,   
 GitHub: https://github.com/Ashok000-1
